@@ -14,6 +14,7 @@ module.exports = grammar({
   // Treat standard whitespace as ignored tokens
   extras: $ => [
     /\s/,
+    $.comment,
   ],
 
   word: $ => $.identifier,
@@ -207,6 +208,7 @@ module.exports = grammar({
     number: $ => /\d+(\.\d+)?/,
     string: $ => /"[^"]*"/,
     identifier: $ => /[a-zA-Z_][a-zA-Z0-9_]*/,
+    comment: $ => /\/\/.*/,
   }
 });
 
