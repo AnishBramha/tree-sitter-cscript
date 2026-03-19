@@ -1,0 +1,16 @@
+ioputfn "Hello, World!";
+
+def foo() as do {
+
+    ioputfn "foo!";
+}
+
+for var i := 0; i < 10; i := i + 1 do {
+
+    foo();
+}
+
+
+
+
+
