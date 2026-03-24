@@ -102,6 +102,7 @@ module.exports = grammar({
 
     print_statement: $ => seq('ioputf', $._expression, ';'),
     println_statement: $ => seq('ioputfn', $._expression, ';'),
+    clock_statement: $ => seq('sysclockf', $._expression, ';'),
 
     return_statement: $ => seq(
       'jump',
